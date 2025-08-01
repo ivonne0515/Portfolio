@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ivonne Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+  </head>
+  
+<body>
+  <header class="header">
+    <a href="#home" class="logo">Ivonne <span>Cardozo</span></a>
+    <i class="bx bx-menu" id="menu-icon" aria-label="Open menu"></i>
+    <nav class="navbar">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects-carousel">Projects</a>
+      <a href="IvonneCardozo_CV_Actualizada.pdf" download="IvonneCardozo_CV" class="cv-button" aria-label="Download my CV">View CV</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="home" id="home">
+      <div class="home-img">
+        <img src="foto1.jpeg" alt="Portrait of Ivonne Cardozo" />
+      </div>
+      <div class="home-content">
+        <h1>Hi, I'm <span>Ivonne</span></h1>
+        <h3 class="text-animation">Junior <span id="animated-role">Frontend</span></h3>
+        <p>
+          I’m a Multimedia Engineering Student passionate about technology, creativity, and problem-solving.
+          <br />I specialize in Frontend Development, UX/UI Design, and 3D Art, combining technical expertise with a
+          creative mindset to craft engaging user experiences and visually stunning projects.
+          <br />In this portfolio, you'll find a showcase of my work in web development, interactive design, and 3D
+          modeling. Each project reflects my dedication to learning and attention to detail.
+        </p>
+        <div class="social-icons">
+          <a href="https://www.linkedin.com/in/ivonne-eliana-cardozo-pacheco-37308a345/" target="_blank" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+          <a href="https://github.com/ivonne0515" target="_blank" aria-label="GitHub"><i class="bx bxl-github"></i></a>
+          <a href="https://www.instagram.com/ivonnecardozo04" target="_blank" aria-label="Instagram"><i class="bx bxl-instagram"></i></a>
+        </div>
+        <a href="#projects-carousel" class="btn">View my projects</a>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-content">
+        <h2 class="heading">About <span>me</span></h2>
+        <h3 class="text-animation">Junior <span id="animated-role-about">Frontend</span></h3>
+        <p>
+          As an eighth-semester Multimedia Engineering student at Universidad Militar Nueva Granada, I strive to bridge the gap between design and functionality, ensuring that every project I create is both visually appealing and user-friendly.
+          <br /><br />
+          Over the years, I’ve worked on academic projects where I’ve developed websites, designed user interfaces, and created 3D models that reflect my dedication to detail and continuous learning.
+          <br /><br />
+          I’m excited to keep expanding my skills and working on projects that challenge me to innovate, connect, and grow as a professional.
+        </p>
+      </div>
+    </section>
+
+    <section id="projects-carousel">
+        <div class="container">
+            <h2 class="heading">My <span>Projects</span></h2>
+          
+            <div class="swiper tranding-slider">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide tranding-slide-img">
+                  <img src="renderbase.jpg" alt="Project 1" />
+                </div>
+                <div class="swiper-slide tranding-slide-img">
+                  <img src="renderbaselado.jpg" alt="Project 2" />
+                </div>
+                <div class="swiper-slide tranding-slide-img">
+                  <img src="artfrente.png" alt="Project 3" />
+                </div>
+                <div class="swiper-slide tranding-slide-img">
+                    <img src="artlado.png" alt="Project 4" />
+                  </div>
+              </div>
+          
+              <div class="tranding-slider-control">
+                <div class="swiper-button-prev slider-arrow">
+                  <i class="bx bx-chevron-left"></i>
+                </div>
+                <div class="swiper-button-next slider-arrow">
+                  <i class="bx bx-chevron-right"></i>
+                </div>
+              </div>
+              
+            </div>
+
+            <!-- Contenido textual de los proyectos debajo -->
+            <div class="tranding-slide-content">
+              <h3 id="project-title">3D Modeling</h3>
+              <p id="project-description">Base renders.</p>
+            </div>
+          </div>
+          
+      
+            <div class="tranding-slider-control">
+              <div class="swiper-button-prev slider-arrow">
+                <i class="bx bx-chevron-left"></i>
+              </div>
+              <div class="swiper-button-next slider-arrow">
+                <i class="bx bx-chevron-right"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+  </main>
+
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+  <script>
+    var TrandingSlider = new Swiper('.tranding-slider', {
+      effect: 'coverflow',
+      grabCursor: true,
+      centeredSlides: true,
+      loop: true,
+      slidesPerView: 'auto',
+      coverflowEffect: {
+        rotate: 0,
+        stretch: 0,
+        depth: 100,
+        modifier: 2.5,
+      },
+      pagination: {
+        el: '.swiper-pagination',
+        clickable: true,
+      },
+      navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+      }
+    });
+  </script>
+  
+  <footer class="footer">
+    <div class="footer-content">
+      <h3>Ivonne Cardozo</h3>
+      <p>Thanks for visiting my portfolio! Feel free to connect with me:</p>
+      <div class="social-icons">
+        <a href="https://www.linkedin.com/in/ivonne-eliana-cardozo-pacheco-37308a345/" target="_blank" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+        <a href="https://github.com/ivonne0515" target="_blank" aria-label="GitHub"><i class="bx bxl-github"></i></a>
+        <a href="https://www.instagram.com/ivonnecardozo04" target="_blank" aria-label="Instagram"><i class="bx bxl-instagram"></i></a>
+      </div>
+      <p class="copyright">
+        &copy; 2025 Ivonne Cardozo. All rights reserved.
+      </p>
+    </div>
+  </footer>
+  
+</body>
+
+</html>
